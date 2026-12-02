@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+datos_locales/
+*.token
+*.key
+.DS_Store
